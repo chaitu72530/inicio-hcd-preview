@@ -1,6 +1,6 @@
 # Inicio HCD review website
 
-Approved website preview prepared for GitHub Pages. It includes 14 website pages and a not-found view in one HTML file. Photos, fonts and the company brochure are embedded. Navigation uses URL fragments so it works at a GitHub Pages repository path.
+Approved website preview prepared for GitHub Pages. It includes 16 site pages, a not-found view and a reusable article-reader template in one HTML file. Photos, fonts and the company brochure are embedded. Navigation uses URL fragments so it works at a GitHub Pages repository path.
 
 This preview prepares an email draft for enquiries. It does not submit or store form data. Resend and custom-domain integration are deferred.
 
@@ -13,3 +13,10 @@ In repository Settings, choose Pages, select **Deploy from a branch**, and publi
 Replace index.html with the next approved complete HTML export and push the update to main. The application source is maintained separately in the local website checkout.
 
 Website content and branding belong to Inicio HCD. Third-party fonts retain their supplied licences in the licenses directory.
+
+
+## Articles and administrator access
+
+The Articles reader and private editor are implemented. Their Supabase connection and the sole administrator account are not yet configured, so the public Articles view has an honest empty state and administrator sign-in is disabled. No password, private draft, session or secret API key is included in this file.
+
+Once configured, article reading and administration require an Internet connection. The marketing pages and enquiry email-draft form continue to work from the standalone file. Clean article URLs with per-article LinkedIn metadata require the supplied static article export/deployment step after publishing. Setup instructions and application source are maintained in the separate local website checkout.
