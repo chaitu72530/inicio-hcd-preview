@@ -2212,7 +2212,9 @@ main .button:is([href^="/start-a-conversation/"], [href^="#/start-a-conversation
 }
 .site-header .button:hover { background: #174f3d; border-color: #174f3d; }
 /* Keep the requested dark-green fill visibly defined on dark hero panels. */
-.editorial-page :is(.home-hero-photo, .page-hero-photo, .closing-section, .service-change, .method-band)
+.home-hero.home-hero-photo .hero-copy .hero-actions
+  .button:is([href^="/start-a-conversation/"], [href^="#/start-a-conversation/"]),
+.editorial-page :is(.page-hero-photo, .closing-section, .service-change, .method-band)
   .button:is([href^="/start-a-conversation/"], [href^="#/start-a-conversation/"]) {
   border-color: #c5ddce;
 }
