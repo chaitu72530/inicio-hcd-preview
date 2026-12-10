@@ -1,0 +1,291 @@
+{
+  "updatedOn": "2026-12-10",
+  "imagery": "Illustrative Indian corporate business scenarios; no stock or generated model is identified as an Inicio employee or actual client.",
+  "originalHeroHeadingsAndGradientsPreserved": true,
+  "uniquePhotoPlacements": 40,
+  "generatedScenes": 25,
+  "preservedSectorImages": 13,
+  "suppliedPortraits": 1,
+  "images": [
+    {
+      "placement": "home-hero-statistics",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "home-explorer-learning",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "home-explorer-systems",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "home-explorer-process",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "home-explorer-change",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "home-case-poultry",
+      "type": "Approved sector illustration",
+      "source": "https://www.pexels.com/photo/chickens-on-a-poultry-farm-26625882/",
+      "license": "https://www.pexels.com/license/",
+      "context": "Illustrative stock imagery; not a photograph of an Inicio client, employee or documented engagement."
+    },
+    {
+      "placement": "home-case-wood",
+      "type": "Approved sector illustration",
+      "source": "https://www.pexels.com/photo/samples-of-wooden-floor-6568684/",
+      "license": "https://www.pexels.com/license/",
+      "context": "Illustrative wood materials only. Not an Inicio client facility, product or documented engagement."
+    },
+    {
+      "placement": "home-founder-context",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "solutions-hero",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "solutions-explorer-process",
+      "type": "Approved sector illustration",
+      "source": "https://www.pexels.com/photo/close-up-of-wood-storage-15442949/",
+      "license": "https://www.pexels.com/license/",
+      "context": "Illustrative wood materials only. Not an Inicio client facility, product or documented engagement."
+    },
+    {
+      "placement": "solutions-explorer-learning",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "solutions-explorer-change",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "solutions-explorer-systems",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "solutions-case-wood",
+      "type": "Approved sector illustration",
+      "source": "https://www.pexels.com/photo/stack-of-brown-books-on-white-table-5089122/",
+      "license": "https://www.pexels.com/license/",
+      "context": "Illustrative wood materials only. Not an Inicio client facility, product or documented engagement."
+    },
+    {
+      "placement": "process-hero",
+      "type": "Approved sector illustration",
+      "source": "https://www.pexels.com/photo/stack-of-lumbers-12278589/",
+      "license": "https://www.pexels.com/license/",
+      "context": "Illustrative wood materials only. Not an Inicio client facility, product or documented engagement."
+    },
+    {
+      "placement": "process-body",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "process-case-wood",
+      "type": "Approved sector illustration",
+      "source": "https://www.pexels.com/photo/brown-wooden-surface-in-close-up-photography-9996341/",
+      "license": "https://www.pexels.com/license/",
+      "context": "Illustrative wood materials only. Not an Inicio client facility, product or documented engagement."
+    },
+    {
+      "placement": "learning-hero",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "learning-body",
+      "type": "Licensed corporate workshop stock",
+      "source": "https://unsplash.com/photos/people-sitting-at-the-table-looking-to-another-person-standing-in-front-of-them-Uz8THWPXwhI",
+      "license": "https://unsplash.com/license",
+      "context": "Illustrative licensed stock. Not Inicio employees, clients, offices or documented engagement evidence. No nationality is inferred from appearance."
+    },
+    {
+      "placement": "learning-case-poultry",
+      "type": "Approved sector illustration",
+      "source": "https://www.pexels.com/photo/hen-chickens-through-chain-link-fence-4200087/",
+      "license": "https://www.pexels.com/license/",
+      "context": "Illustrative stock imagery; not a photograph of an Inicio client, employee or documented engagement."
+    },
+    {
+      "placement": "change-hero",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "change-body",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "change-case-wood",
+      "type": "Approved sector illustration",
+      "source": "https://www.pexels.com/photo/stacks-of-wooden-planks-8817836/",
+      "license": "https://www.pexels.com/license/",
+      "context": "Illustrative wood materials only. Not an Inicio client facility, product or documented engagement."
+    },
+    {
+      "placement": "systems-hero",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "systems-body",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "systems-case-wood",
+      "type": "Approved sector illustration",
+      "source": "https://www.pexels.com/photo/stack-of-woods-in-close-up-8447804/",
+      "license": "https://www.pexels.com/license/",
+      "context": "Illustrative wood materials only. Not an Inicio client facility, product or documented engagement."
+    },
+    {
+      "placement": "method-hero",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "results-hero",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "results-case-poultry",
+      "type": "Approved sector illustration",
+      "source": "https://www.pexels.com/photo/industrial-chicken-farm-2253583/",
+      "license": "https://www.pexels.com/license/",
+      "context": "Illustrative stock imagery; not a photograph of an Inicio client, employee or documented engagement."
+    },
+    {
+      "placement": "results-case-wood",
+      "type": "Approved sector illustration",
+      "source": "https://www.pexels.com/photo/close-up-shot-of-plywood-7479035/",
+      "license": "https://www.pexels.com/license/",
+      "context": "Illustrative wood materials only. Not an Inicio client facility, product or documented engagement."
+    },
+    {
+      "placement": "poultry-hero",
+      "type": "Approved sector illustration",
+      "source": "https://www.pexels.com/photo/chickens-on-farm-17765441/",
+      "license": "https://www.pexels.com/license/",
+      "context": "Illustrative stock imagery; not a photograph of an Inicio client, employee or documented engagement."
+    },
+    {
+      "placement": "wood-hero",
+      "type": "Approved sector illustration",
+      "source": "https://www.pexels.com/photo/stacks-of-lumber-in-close-up-photography-12278587/",
+      "license": "https://www.pexels.com/license/",
+      "context": "Illustrative wood materials only. Not an Inicio client facility, product or documented engagement."
+    },
+    {
+      "placement": "about-hero",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "conversation-hero",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "contact-hero",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "contact-body",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "privacy-hero",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "not-found-hero",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "articles-hero",
+      "type": "AI-generated corporate scenario",
+      "source": "OpenAI image generation",
+      "license": "AI-generated illustrative asset created for this project",
+      "context": "AI-generated illustrative Indian corporate scenario. Not a photograph captured in India, actual Inicio staff, an actual client or evidence of engagement outcomes."
+    },
+    {
+      "placement": "supplied-lead-consultant-portrait",
+      "type": "User-supplied consultant portrait",
+      "source": "User-supplied Inicio brochure, page 10",
+      "license": "User-supplied company asset; existing authorised use",
+      "context": "Sreedhar Pothupalem, Lead Consultant at Inicio HCD"
+    }
+  ]
+}
