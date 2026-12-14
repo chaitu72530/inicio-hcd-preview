@@ -1,0 +1,30 @@
+{
+  "updatedOn": "2026-12-14",
+  "note": "Four AI-generated illustrative automated feeding scenes replace the previous poultry images at the client’s request. Not photographs of an actual client farm.",
+  "images": [
+    {
+      "placement": "home-case-poultry",
+      "provider": "OpenAI image generation",
+      "context": "Illustrative automated poultry feeding scene, not evidence of a client facility.",
+      "prompt": "Landscape3:2 editorial photograph, low eye-level view inside a clean commercial Indian broiler poultry shed. In foreground white broiler chickens actively eating visible beige feed pellets from a red circular automatic pan feeder. Show the real closed metal auger feed pipe running horizontally above the feeder, its vertical drop tube and pellets entering the pan. Several identical correctly spaced feeders recede into background. Main feeder and chickens fully visible, bright natural ventilation light, credible simple agricultural machinery, photographic realism. No people, no logos or text, no watermarks, no fantasy robot or impossible machinery."
+    },
+    {
+      "placement": "learning-case-poultry",
+      "provider": "OpenAI image generation",
+      "context": "Illustrative automated poultry feeding scene, not evidence of a client facility.",
+      "prompt": "Landscape3:2 documentary photograph in a modern Indian poultry feeding operation. A different composition and shed from other scenes: a clearly visible galvanized feed hopper supplies a horizontal auger line with orange automatic pan feeders, brown laying hens actively eating pellets around the nearest feeder. Three-quarter side view focuses on hopper, motor enclosure, drop tube and feeding pan together, clean realistic machinery, no impossible exposed gears. Bright balanced exposure, all important equipment and birds inside frame, no people, logos, text or watermark. Illustrative commercial poultry operation."
+    },
+    {
+      "placement": "results-case-poultry",
+      "provider": "OpenAI image generation",
+      "context": "Illustrative automated poultry feeding scene, not evidence of a client facility.",
+      "prompt": "One landscape3:2 photorealistic editorial photograph of automated poultry feeding inside an Indian commercial farm. Strong diagonal perspective of a feed delivery line running from a small practical galvanized hopper into yellow circular feed pans with white chickens eating clearly visible pellets. Nearest pan in sharp focus with delivery drop tube and closed auger pipe unmistakable, line receding toward far rear of shed. Distinct camera angle, yellow equipment and different farm environment from red/orange feeder photos. Bright natural light, realistic scale, complete equipment and birds, no people or added graphics, no logos/text/watermark."
+    },
+    {
+      "placement": "poultry-hero",
+      "provider": "OpenAI image generation",
+      "context": "Illustrative automated poultry feeding scene, not evidence of a client facility.",
+      "prompt": "One continuous ULTRAWIDE3:1 landscape editorial photograph around2400x800, inside a clean commercial Indian poultry shed. All meaningful feeding activity in RIGHTMOST35% of canvas: a real practical galvanized feed hopper and closed horizontal auger feed line connected to red automatic pan feeders through vertical drop tubes, with white broiler chickens actively eating visible beige pellets at the nearest pan. Realistic agricultural equipment and believable scale, bright natural daylight, clear technical detail. Keep the main hopper, feed drop, feeding pan and eating chickens fully inside right-side area with breathing room. Left65% is naturally continuous softly defocused shed aisle and flock, suitable behind existing website heading and dark-green gradient. No painted gradient, no collage, inset panel, seam, text, logos or watermark. Illustrative farming scene, not evidence of a particular client facility."
+    }
+  ]
+}

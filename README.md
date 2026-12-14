@@ -24,3 +24,7 @@ Once configured, article reading and administration require an Internet connecti
 ## Image update — 10 December 2026
 
 The original hero heading placement, typography and green gradients are preserved. Corporate scenes now include AI-generated illustrative imagery matched to the adjacent copy, with separate mobile compositions. These scenes do not depict actual Inicio staff, clients or documented engagement outcomes. The approved poultry and wood images and the supplied consultant portrait are retained. Forty photo placements remain unique. Source notes are recorded in `licenses/IMAGE-SOURCES-2026-12-10.json`.
+
+## Poultry feeding update — 14 December 2026
+
+Four poultry images now show automated feed-delivery equipment and chickens eating. The other36photos, all headings and existing hero gradients are unchanged. Sources: `licenses/POULTRY-FEEDING-2026-12-14.json`.
